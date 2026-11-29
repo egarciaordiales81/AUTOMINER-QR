@@ -1,0 +1,172 @@
+{
+  "AUT-001": {
+    "title": "Granito",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-002": {
+    "title": "Hormigón armado",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-003": {
+    "title": "Aluminio",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-004": {
+    "title": "Vidrio arquitectónico",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-005": {
+    "title": "Acero estructural",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-006": {
+    "title": "Radiadores seccionales de hierro fundido",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-007": {
+    "title": "Cerámica sanitaria",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-008": {
+    "title": "Caliza ornamental pulida para revestimientos interiores",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-009": {
+    "title": "Caliza ornamental pulida para pavimentos interiores",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-010": {
+    "title": "Puertas cortafuego",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-011": {
+    "title": "Falso techo acústico registrable de placas de yeso laminado (PYL / Pladur)",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-012": {
+    "title": "Puertas y cerramientos automáticos de acceso",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-013": {
+    "title": "Sistemas de iluminación interior y exterior",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-014": {
+    "title": "Gres cerámico para revestimientos interiores",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-015": {
+    "title": "Sistemas de protección contra incendios",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-016": {
+    "title": "Climatización y ventilación",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-017": {
+    "title": "Pizarra mural de aula",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-018": {
+    "title": "Pantalla de proyección enrollable",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-019": {
+    "title": "Canalización eléctrica perimetral y tomas",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-020": {
+    "title": "Ventanas interiores con persianas venecianas",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-021": {
+    "title": "Puerta interior de aula",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-022": {
+    "title": "Composite cementicio para pavimentos de aula",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-023": {
+    "title": "Geotermia con agua de mina y red térmica de Barredo",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-024": {
+    "title": "Ladrillo cerámico y fábrica de albañilería",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-025": {
+    "title": "Placas de yeso laminado y tabiquería seca",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-026": {
+    "title": "Composite cementicio para pavimentos interiores",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-027": {
+    "title": "Asfalto y mezclas bituminosas",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-028": {
+    "title": "Acero inoxidable",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-029": {
+    "title": "Placas acústicas de viruta de madera mineralizada",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-030": {
+    "title": "Fundición gris para rejillas de drenaje",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-031": {
+    "title": "Cemento",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-032": {
+    "title": "Morteros de construcción",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-033": {
+    "title": "Yeso para construcción",
+    "count": 8,
+    "unique": 8
+  },
+  "AUT-034": {
+    "title": "Pinturas arquitectónicas",
+    "count": 8,
+    "unique": 8
+  }
+}
