@@ -1,0 +1,73 @@
+@import url("site.css");
+
+/* Propuesta de cabecera institucional · AUTOMINER-QR */
+.institutional-strip{
+  background:#fff;
+  border-bottom:1px solid #e7edf1;
+}
+.institutional-row{
+  min-height:66px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:28px;
+  padding:8px 0;
+}
+.institutional-context{
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  color:var(--azul);
+  line-height:1.25;
+}
+.institutional-context strong{
+  font-size:.78rem;
+  letter-spacing:.11em;
+  text-transform:uppercase;
+}
+.institutional-context span{
+  margin-top:4px;
+  color:var(--gris);
+  font-size:.84rem;
+}
+.institutional-logos{
+  display:flex;
+  align-items:center;
+  gap:22px;
+  flex:0 0 auto;
+}
+.institutional-logo{
+  width:auto;
+  object-fit:contain;
+}
+.institutional-logo.uniovi{
+  height:48px;
+}
+.institutional-logo.epm{
+  height:44px;
+}
+.institutional-divider{
+  width:1px;
+  height:38px;
+  background:#d6e0e6;
+}
+
+@media(max-width:900px){
+  .institutional-row{
+    min-height:58px;
+    justify-content:center;
+    padding:7px 0;
+  }
+  .institutional-context{display:none}
+  .institutional-logos{gap:14px}
+  .institutional-logo.uniovi{height:39px}
+  .institutional-logo.epm{height:34px}
+  .institutional-divider{height:30px}
+}
+
+@media(max-width:520px){
+  .institutional-logos{gap:10px}
+  .institutional-logo.uniovi{height:34px}
+  .institutional-logo.epm{height:29px}
+  .institutional-divider{height:26px}
+}
