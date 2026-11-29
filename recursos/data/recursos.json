@@ -1,0 +1,2202 @@
+{
+  "bauxita": {
+    "slug": "bauxita",
+    "name": "Bauxita",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t",
+    "world_total": 411000000,
+    "top_producers": [
+      {
+        "country": "Guinea",
+        "value": 142000000,
+        "continent": "África",
+        "share": 34.55
+      },
+      {
+        "country": "Australia",
+        "value": 100462000,
+        "continent": "Oceanía",
+        "share": 24.44
+      },
+      {
+        "country": "China",
+        "value": 64200000,
+        "continent": "Asia",
+        "share": 15.62
+      },
+      {
+        "country": "Brazil",
+        "value": 31848662,
+        "continent": "Sudamérica",
+        "share": 7.75
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "África",
+        "value": 145478063,
+        "share": 35.4
+      },
+      {
+        "continent": "Asia",
+        "value": 115762351,
+        "share": 28.17
+      },
+      {
+        "continent": "Oceanía",
+        "value": 100462000,
+        "share": 24.44
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 34516415,
+        "share": 8.4
+      },
+      {
+        "continent": "Europa",
+        "value": 8729851,
+        "share": 2.12
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 6046559,
+        "share": 1.47
+      }
+    ],
+    "status": "verified",
+    "source": "BGS World Mineral Production 2020–2024",
+    "source_url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/",
+    "note": "Producción minera de bauxita, BGS 2024.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-003",
+      "AUT-012",
+      "AUT-017",
+      "AUT-020"
+    ]
+  },
+  "mineral-de-hierro": {
+    "slug": "mineral-de-hierro",
+    "name": "Mineral de hierro",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t",
+    "world_total": 3339000000,
+    "top_producers": [
+      {
+        "country": "China",
+        "value": 1041935000,
+        "continent": "Asia",
+        "share": 31.21
+      },
+      {
+        "country": "Australia",
+        "value": 954223810,
+        "continent": "Oceanía",
+        "share": 28.58
+      },
+      {
+        "country": "Brazil",
+        "value": 450062140,
+        "continent": "Sudamérica",
+        "share": 13.48
+      },
+      {
+        "country": "India",
+        "value": 289395000,
+        "continent": "Asia",
+        "share": 8.67
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Asia",
+        "value": 1496175292,
+        "share": 44.81
+      },
+      {
+        "continent": "Oceanía",
+        "value": 954223810,
+        "share": 28.58
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 481046880,
+        "share": 14.41
+      },
+      {
+        "continent": "Europa",
+        "value": 160995251,
+        "share": 4.82
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 144202419,
+        "share": 4.32
+      },
+      {
+        "continent": "África",
+        "value": 75711977,
+        "share": 2.27
+      },
+      {
+        "continent": "Otros",
+        "value": 27096737,
+        "share": 0.81
+      }
+    ],
+    "status": "verified",
+    "source": "BGS World Mineral Production 2020–2024",
+    "source_url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/",
+    "note": "BGS 2024; tonelaje bruto de mineral, no contenido Fe.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-002",
+      "AUT-005",
+      "AUT-006",
+      "AUT-010",
+      "AUT-011",
+      "AUT-013",
+      "AUT-015",
+      "AUT-016",
+      "AUT-018",
+      "AUT-019",
+      "AUT-021",
+      "AUT-023",
+      "AUT-025",
+      "AUT-026",
+      "AUT-028",
+      "AUT-029",
+      "AUT-030"
+    ]
+  },
+  "cromita": {
+    "slug": "cromita",
+    "name": "Cromita / minerales de cromo",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t",
+    "world_total": 42400000,
+    "top_producers": [
+      {
+        "country": "South Africa",
+        "value": 22919732,
+        "continent": "África",
+        "share": 54.06
+      },
+      {
+        "country": "Kazakhstan",
+        "value": 7047000,
+        "continent": "Asia",
+        "share": 16.62
+      },
+      {
+        "country": "India",
+        "value": 3026273,
+        "continent": "Asia",
+        "share": 7.14
+      },
+      {
+        "country": "Turkey",
+        "value": 2981930,
+        "continent": "Asia",
+        "share": 7.03
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "África",
+        "value": 25507127,
+        "share": 60.16
+      },
+      {
+        "continent": "Asia",
+        "value": 14050749,
+        "share": 33.14
+      },
+      {
+        "continent": "Europa",
+        "value": 2130793,
+        "share": 5.03
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 529947,
+        "share": 1.25
+      },
+      {
+        "continent": "Oceanía",
+        "value": 178000,
+        "share": 0.42
+      }
+    ],
+    "status": "verified",
+    "source": "BGS World Mineral Production 2020–2024",
+    "source_url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/",
+    "note": "Minerales y concentrados de cromo, BGS 2024.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-028"
+    ]
+  },
+  "manganeso": {
+    "slug": "manganeso",
+    "name": "Mineral de manganeso",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t",
+    "world_total": 53300000,
+    "top_producers": [
+      {
+        "country": "South Africa",
+        "value": 19710045,
+        "continent": "África",
+        "share": 36.98
+      },
+      {
+        "country": "Gabon",
+        "value": 7100000,
+        "continent": "África",
+        "share": 13.32
+      },
+      {
+        "country": "Australia",
+        "value": 6607903,
+        "continent": "Oceanía",
+        "share": 12.4
+      },
+      {
+        "country": "Ghana",
+        "value": 5009377,
+        "continent": "África",
+        "share": 9.4
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "África",
+        "value": 33402504,
+        "share": 62.67
+      },
+      {
+        "continent": "Asia",
+        "value": 10647500,
+        "share": 19.98
+      },
+      {
+        "continent": "Oceanía",
+        "value": 6607903,
+        "share": 12.4
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 1648001,
+        "share": 3.09
+      },
+      {
+        "continent": "Europa",
+        "value": 599167,
+        "share": 1.12
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 435286,
+        "share": 0.82
+      }
+    ],
+    "status": "verified",
+    "source": "BGS World Mineral Production 2020–2024",
+    "source_url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/",
+    "note": "",
+    "aliases": [],
+    "aut_links": [
+      "AUT-006",
+      "AUT-028",
+      "AUT-030"
+    ]
+  },
+  "molibdeno": {
+    "slug": "molibdeno",
+    "name": "Molibdeno (mina)",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t de Mo",
+    "world_total": 334000,
+    "top_producers": [
+      {
+        "country": "China",
+        "value": 116550,
+        "continent": "Asia",
+        "share": 34.9
+      },
+      {
+        "country": "USA",
+        "value": 67000,
+        "continent": "Norteamérica",
+        "share": 20.06
+      },
+      {
+        "country": "Peru",
+        "value": 41942,
+        "continent": "Sudamérica",
+        "share": 12.56
+      },
+      {
+        "country": "Chile",
+        "value": 40570,
+        "continent": "Sudamérica",
+        "share": 12.15
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Asia",
+        "value": 150018,
+        "share": 44.92
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 85647,
+        "share": 25.64
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 82712,
+        "share": 24.76
+      },
+      {
+        "continent": "Europa",
+        "value": 13410,
+        "share": 4.01
+      },
+      {
+        "continent": "Oceanía",
+        "value": 1750,
+        "share": 0.52
+      },
+      {
+        "continent": "Otros/no desglosado",
+        "value": 463,
+        "share": 0.14
+      }
+    ],
+    "status": "verified",
+    "source": "BGS World Mineral Production 2020–2024",
+    "source_url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/",
+    "note": "",
+    "aliases": [],
+    "aut_links": [
+      "AUT-028"
+    ]
+  },
+  "niquel": {
+    "slug": "niquel",
+    "name": "Níquel (mina)",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t de Ni",
+    "world_total": 3800000,
+    "top_producers": [
+      {
+        "country": "Indonesia",
+        "value": 2328000,
+        "continent": "Asia",
+        "share": 61.26
+      },
+      {
+        "country": "Philippines",
+        "value": 354132,
+        "continent": "Asia",
+        "share": 9.32
+      },
+      {
+        "country": "Russia",
+        "value": 268700,
+        "continent": "Europa",
+        "share": 7.07
+      },
+      {
+        "country": "Australia",
+        "value": 128157,
+        "continent": "Oceanía",
+        "share": 3.37
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Asia",
+        "value": 2813223,
+        "share": 74.03
+      },
+      {
+        "continent": "Europa",
+        "value": 311768,
+        "share": 8.2
+      },
+      {
+        "continent": "Oceanía",
+        "value": 281684,
+        "share": 7.41
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 132849,
+        "share": 3.5
+      },
+      {
+        "continent": "África",
+        "value": 122380,
+        "share": 3.22
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 112212,
+        "share": 2.95
+      },
+      {
+        "continent": "Otros",
+        "value": 44500,
+        "share": 1.17
+      }
+    ],
+    "status": "verified",
+    "source": "BGS World Mineral Production 2020–2024",
+    "source_url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/",
+    "note": "",
+    "aliases": [],
+    "aut_links": [
+      "AUT-028"
+    ]
+  },
+  "feldespato": {
+    "slug": "feldespato",
+    "name": "Feldespato",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t",
+    "world_total": 36353265,
+    "top_producers": [
+      {
+        "country": "Turquía",
+        "value": 8983207,
+        "continent": "Asia",
+        "share": 24.71
+      },
+      {
+        "country": "India",
+        "value": 6000000,
+        "continent": "Asia",
+        "share": 16.5
+      },
+      {
+        "country": "Irán",
+        "value": 4022397,
+        "continent": "Asia",
+        "share": 11.06
+      },
+      {
+        "country": "China",
+        "value": 3700000,
+        "continent": "Asia",
+        "share": 10.18
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Asia",
+        "value": 27810248,
+        "share": 76.5
+      },
+      {
+        "continent": "Europa",
+        "value": 4227885,
+        "share": 11.63
+      },
+      {
+        "continent": "África",
+        "value": 1672250,
+        "share": 4.6
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 996079,
+        "share": 2.74
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 843396,
+        "share": 2.32
+      },
+      {
+        "continent": "Europa/Asia (Rusia)",
+        "value": 799772,
+        "share": 2.2
+      },
+      {
+        "continent": "Oceanía",
+        "value": 3635,
+        "share": 0.01
+      }
+    ],
+    "status": "verified",
+    "source": "World Mining Data 2026 (BMF Austria)",
+    "source_url": "https://www.bmf.gv.at/en/topics/mining/mineral-resources-policy/wmd.html",
+    "note": "WMD 2026, producción 2024. La serie completa por países permite cerrar el total mundial, el ranking y el reparto continental.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-001",
+      "AUT-007",
+      "AUT-014"
+    ],
+    "continent_note": "Reparto calculado con la serie completa WMD 2024. Rusia se mantiene como categoría transcontinental Europa/Asia."
+  },
+  "yeso": {
+    "slug": "yeso",
+    "name": "Yeso natural",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t",
+    "world_total": 162000000,
+    "top_producers": [
+      {
+        "country": "Estados Unidos",
+        "value": 20800000,
+        "continent": "Norteamérica",
+        "share": 12.84
+      },
+      {
+        "country": "Irán",
+        "value": 16000000,
+        "continent": "Asia",
+        "share": 9.88
+      },
+      {
+        "country": "Omán",
+        "value": 14000000,
+        "continent": "Asia",
+        "share": 8.64
+      },
+      {
+        "country": "China",
+        "value": 12000000,
+        "continent": "Asia",
+        "share": 7.41
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Asia",
+        "value": 75600000,
+        "share": 46.58
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 29800000,
+        "share": 18.36
+      },
+      {
+        "continent": "Otros países",
+        "value": 22000000,
+        "share": 13.56
+      },
+      {
+        "continent": "Europa",
+        "value": 18100000,
+        "share": 11.15
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 5800000,
+        "share": 3.57
+      },
+      {
+        "continent": "Europa/Asia (Rusia)",
+        "value": 4300000,
+        "share": 2.65
+      },
+      {
+        "continent": "Oceanía",
+        "value": 4200000,
+        "share": 2.59
+      },
+      {
+        "continent": "África",
+        "value": 2500000,
+        "share": 1.54
+      }
+    ],
+    "status": "verified",
+    "source": "USGS Mineral Commodity Summaries 2026 · Gypsum",
+    "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gypsum.pdf",
+    "note": "Se adopta USGS para mantener la categoría «yeso natural» y no mezclarla con la serie WMD «Gypsum and Anhydrite». Producción minera mundial 2024; total USGS redondeado.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-002",
+      "AUT-011",
+      "AUT-025",
+      "AUT-026",
+      "AUT-031",
+      "AUT-033"
+    ],
+    "continent_note": "Distribución calculada a partir de las filas por país publicadas por USGS. «Otros países» se mantiene sin asignación continental; Rusia se conserva como categoría transcontinental. Los porcentajes se normalizan sobre la suma de filas publicadas (162,3 Mt).",
+    "reserves_note": "USGS caracteriza los recursos de yeso como grandes y ampliamente distribuidos; la disponibilidad geológica global no se considera una limitación inmediata comparable a la de minerales escasos."
+  },
+  "caolin": {
+    "slug": "caolin",
+    "name": "Caolín",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t",
+    "world_total": 48903417,
+    "top_producers": [
+      {
+        "country": "China",
+        "value": 8448000,
+        "continent": "Asia",
+        "share": 17.27
+      },
+      {
+        "country": "India",
+        "value": 8400000,
+        "continent": "Asia",
+        "share": 17.18
+      },
+      {
+        "country": "Rusia",
+        "value": 5100000,
+        "continent": "Europa/Asia",
+        "share": 10.43
+      },
+      {
+        "country": "Estados Unidos",
+        "value": 4640000,
+        "continent": "Norteamérica",
+        "share": 9.49
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Asia",
+        "value": 27664663,
+        "share": 56.57
+      },
+      {
+        "continent": "Europa",
+        "value": 9247636,
+        "share": 18.91
+      },
+      {
+        "continent": "Europa/Asia (Rusia)",
+        "value": 5100626,
+        "share": 10.43
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 4890342,
+        "share": 10.0
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 1251927,
+        "share": 2.56
+      },
+      {
+        "continent": "África",
+        "value": 498815,
+        "share": 1.02
+      },
+      {
+        "continent": "Oceanía",
+        "value": 239627,
+        "share": 0.49
+      }
+    ],
+    "status": "verified",
+    "source": "World Mining Data 2026 (BMF Austria)",
+    "source_url": "https://www.bmf.gv.at/en/topics/mining/mineral-resources-policy/wmd.html",
+    "note": "WMD 2026, producción 2024 de kaolín (China-Clay). Esta estadística no representa al conjunto de todas las arcillas cerámicas.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-007"
+    ],
+    "continent_note": "Reparto calculado con la serie completa WMD 2024. Rusia se mantiene como categoría transcontinental Europa/Asia."
+  },
+  "mica": {
+    "slug": "mica",
+    "name": "Mica natural (escamas y fragmentos)",
+    "category": "mineral",
+    "year": 2025,
+    "unit": "t",
+    "world_total": 350000,
+    "top_producers": [
+      {
+        "country": "China",
+        "value": 85000,
+        "continent": "Asia",
+        "share": 24.29
+      },
+      {
+        "country": "Madagascar",
+        "value": 70000,
+        "continent": "África",
+        "share": 20.0
+      },
+      {
+        "country": "Finlandia",
+        "value": 57000,
+        "continent": "Europa",
+        "share": 16.29
+      },
+      {
+        "country": "Estados Unidos",
+        "value": 26000,
+        "continent": "Norteamérica",
+        "share": 7.43
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Asia",
+        "value": 122500,
+        "share": 34.95
+      },
+      {
+        "continent": "Europa",
+        "value": 79000,
+        "share": 22.54
+      },
+      {
+        "continent": "África",
+        "value": 70000,
+        "share": 19.97
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 40000,
+        "share": 11.41
+      },
+      {
+        "continent": "Otros países",
+        "value": 39000,
+        "share": 11.13
+      }
+    ],
+    "status": "verified",
+    "source": "USGS Mineral Commodity Summaries 2026 · Mica",
+    "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-mica.pdf",
+    "note": "La estadística se define explícitamente como mica natural en escamas y fragmentos (scrap and flake). La mica en lámina (sheet mica) constituye una serie distinta y no se mezcla aquí.",
+    "aliases": [
+      "Mica"
+    ],
+    "aut_links": [
+      "AUT-001",
+      "AUT-023"
+    ],
+    "continent_note": "Distribución calculada a partir de las filas de producción 2025 publicadas por USGS; «Otros países» permanece sin asignación continental.",
+    "reserves_note": "USGS considera que los recursos de mica en escamas y fragmentos son muy abundantes y que las reservas mundiales son grandes."
+  },
+  "silice-industrial": {
+    "slug": "silice-industrial",
+    "name": "Sílice industrial / arena silícea",
+    "category": "mineral",
+    "year": 2025,
+    "unit": "t",
+    "world_total": 430000000,
+    "top_producers": [
+      {
+        "country": "Estados Unidos",
+        "value": 120000000,
+        "continent": "Norteamérica",
+        "share": 27.91
+      },
+      {
+        "country": "China",
+        "value": 92000000,
+        "continent": "Asia",
+        "share": 21.4
+      },
+      {
+        "country": "Países Bajos",
+        "value": 68000000,
+        "continent": "Europa",
+        "share": 15.81
+      },
+      {
+        "country": "Turquía",
+        "value": 14000000,
+        "continent": "Asia",
+        "share": 3.26
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Asia",
+        "value": 129600000,
+        "share": 30.47
+      },
+      {
+        "continent": "Europa",
+        "value": 128900000,
+        "share": 30.3
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 126500000,
+        "share": 29.74
+      },
+      {
+        "continent": "Otros países",
+        "value": 23000000,
+        "share": 5.41
+      },
+      {
+        "continent": "Europa/Asia (Rusia)",
+        "value": 7300000,
+        "share": 1.72
+      },
+      {
+        "continent": "Oceanía",
+        "value": 5600000,
+        "share": 1.32
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 4500000,
+        "share": 1.06
+      }
+    ],
+    "status": "verified",
+    "source": "USGS Mineral Commodity Summaries 2026 · Sand and Gravel (Industrial)",
+    "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-sand-industrial.pdf",
+    "note": "USGS 2025. La categoría corresponde a arena y grava industrial; las comparaciones internacionales pueden verse afectadas por diferencias nacionales de terminología, especificaciones y cobertura estadística.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-001",
+      "AUT-004",
+      "AUT-005",
+      "AUT-006",
+      "AUT-007",
+      "AUT-012",
+      "AUT-013",
+      "AUT-014",
+      "AUT-020",
+      "AUT-021",
+      "AUT-022",
+      "AUT-024",
+      "AUT-026",
+      "AUT-030",
+      "AUT-034"
+    ],
+    "continent_note": "Distribución calculada a partir de las filas de producción 2025 publicadas por USGS. «Otros países» permanece sin asignación continental y Rusia como categoría transcontinental.",
+    "reserves_note": "USGS considera que los recursos de arena silícea industrial son grandes y ampliamente distribuidos, aunque las calidades aptas para usos específicos dependen de requisitos mineralógicos y granulométricos."
+  },
+  "cobre": {
+    "slug": "cobre",
+    "name": "Cobre (mina)",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t de Cu",
+    "world_total": 22911145,
+    "top_producers": [
+      {
+        "country": "Chile",
+        "value": 5505890,
+        "continent": "Sudamérica",
+        "share": 24.03
+      },
+      {
+        "country": "República Democrática del Congo",
+        "value": 3100234,
+        "continent": "África",
+        "share": 13.53
+      },
+      {
+        "country": "Perú",
+        "value": 2736237,
+        "continent": "Sudamérica",
+        "share": 11.94
+      },
+      {
+        "country": "China",
+        "value": 1842900,
+        "continent": "Asia",
+        "share": 8.04
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Sudamérica",
+        "value": 8742893,
+        "share": 38.16
+      },
+      {
+        "continent": "Asia",
+        "value": 4724278,
+        "share": 20.62
+      },
+      {
+        "continent": "África",
+        "value": 4172120,
+        "share": 18.21
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 2281950,
+        "share": 9.96
+      },
+      {
+        "continent": "Europa",
+        "value": 1092862,
+        "share": 4.77
+      },
+      {
+        "continent": "Europa/Asia (Rusia)",
+        "value": 1044748,
+        "share": 4.56
+      },
+      {
+        "continent": "Oceanía",
+        "value": 852295,
+        "share": 3.72
+      }
+    ],
+    "status": "verified",
+    "source": "World Mining Data 2026 (BMF Austria)",
+    "source_url": "https://www.bmf.gv.at/en/topics/mining/mineral-resources-policy/wmd.html",
+    "note": "WMD 2026, producción minera 2024 expresada como contenido de Cu.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-010",
+      "AUT-012",
+      "AUT-013",
+      "AUT-015",
+      "AUT-019",
+      "AUT-023"
+    ],
+    "continent_note": "Reparto calculado con la serie completa WMD 2024. Rusia se mantiene como categoría transcontinental Europa/Asia."
+  },
+  "zinc": {
+    "slug": "zinc",
+    "name": "Zinc (mina)",
+    "category": "mineral",
+    "year": 2025,
+    "unit": "t de Zn",
+    "world_total": 13000000,
+    "top_producers": [
+      {
+        "country": "China",
+        "value": 4100000,
+        "continent": "Asia",
+        "share": 31.54
+      },
+      {
+        "country": "Perú",
+        "value": 1500000,
+        "continent": "Sudamérica",
+        "share": 11.54
+      },
+      {
+        "country": "Australia",
+        "value": 1100000,
+        "continent": "Oceanía",
+        "share": 8.46
+      },
+      {
+        "country": "India",
+        "value": 870000,
+        "continent": "Asia",
+        "share": 6.69
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Asia",
+        "value": 5330000,
+        "share": 42.5
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 2000000,
+        "share": 15.95
+      },
+      {
+        "continent": "Otros países",
+        "value": 2000000,
+        "share": 15.95
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 1450000,
+        "share": 11.56
+      },
+      {
+        "continent": "Oceanía",
+        "value": 1100000,
+        "share": 8.77
+      },
+      {
+        "continent": "Europa/Asia (Rusia)",
+        "value": 430000,
+        "share": 3.43
+      },
+      {
+        "continent": "Europa",
+        "value": 230000,
+        "share": 1.83
+      }
+    ],
+    "status": "verified",
+    "source": "USGS Mineral Commodity Summaries 2026 · Zinc",
+    "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-zinc.pdf",
+    "note": "Estimaciones USGS 2025. Se conserva el año 2025 por ser más reciente que la serie WMD 2024.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-011",
+      "AUT-016",
+      "AUT-025",
+      "AUT-029"
+    ],
+    "continent_note": "Distribución calculada a partir de las filas por país publicadas por USGS. «Otros países» se mantiene sin asignación continental y Rusia como transcontinental; los porcentajes se normalizan sobre la suma de las filas publicadas.",
+    "reserves_note": "USGS MCS 2026 estima reservas mundiales de zinc del orden de 240 Mt de Zn e identifica recursos globales cercanos a 1,9 Gt."
+  },
+  "indio": {
+    "slug": "indio",
+    "name": "Indio refinado",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t de In",
+    "world_total": 1020,
+    "top_producers": [
+      {
+        "country": "China",
+        "value": 688,
+        "share": 67.45,
+        "continent": "Asia"
+      },
+      {
+        "country": "Corea del Sur",
+        "value": 180,
+        "share": 17.65,
+        "continent": "Asia"
+      },
+      {
+        "country": "Japón",
+        "value": 65,
+        "share": 6.37,
+        "continent": "Asia"
+      },
+      {
+        "country": "Canadá",
+        "value": 40,
+        "share": 3.92,
+        "continent": "Norteamérica"
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Asia",
+        "value": 934,
+        "share": 91.57
+      },
+      {
+        "continent": "Europa",
+        "value": 40,
+        "share": 3.92
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 40,
+        "share": 3.92
+      },
+      {
+        "continent": "Europa/Asia (Rusia)",
+        "value": 6,
+        "share": 0.59
+      }
+    ],
+    "status": "verified",
+    "source": "World Mining Data 2026 (BMF Austria)",
+    "source_url": "https://www.bmf.gv.at/en/topics/mining/mineral-resources-policy/wmd.html",
+    "note": "WMD 2026, producción 2024 de indio expresada como contenido de In. La ficha utiliza la serie internacional de producción/refinado publicada por WMD.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-012",
+      "AUT-013"
+    ],
+    "continent_note": "Reparto calculado con la serie WMD 2024. Rusia se mantiene como categoría transcontinental Europa/Asia."
+  },
+  "tierras-raras": {
+    "slug": "tierras-raras",
+    "name": "Tierras raras (óxidos equivalentes)",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t REO",
+    "world_total": 398008,
+    "top_producers": [
+      {
+        "country": "China",
+        "value": 270000,
+        "share": 67.84,
+        "continent": "Asia"
+      },
+      {
+        "country": "Estados Unidos",
+        "value": 45493,
+        "share": 11.43,
+        "continent": "Norteamérica"
+      },
+      {
+        "country": "Myanmar",
+        "value": 39400,
+        "share": 9.9,
+        "continent": "Asia"
+      },
+      {
+        "country": "Australia",
+        "value": 20100,
+        "share": 5.05,
+        "continent": "Oceanía"
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Asia",
+        "value": 322250,
+        "share": 80.97
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 45493,
+        "share": 11.43
+      },
+      {
+        "continent": "Oceanía",
+        "value": 20100,
+        "share": 5.05
+      },
+      {
+        "continent": "África",
+        "value": 8014,
+        "share": 2.01
+      },
+      {
+        "continent": "Europa/Asia (Rusia)",
+        "value": 1761,
+        "share": 0.44
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 390,
+        "share": 0.1
+      }
+    ],
+    "status": "verified",
+    "source": "World Mining Data 2026 (BMF Austria)",
+    "source_url": "https://www.bmf.gv.at/en/topics/mining/mineral-resources-policy/wmd.html",
+    "note": "WMD 2026, producción 2024 expresada como contenido equivalente de óxidos de tierras raras (REO).",
+    "aliases": [],
+    "aut_links": [
+      "AUT-012",
+      "AUT-013"
+    ],
+    "continent_note": "Reparto calculado con la serie completa WMD 2024. Rusia se mantiene como categoría transcontinental Europa/Asia."
+  },
+  "potasa": {
+    "slug": "potasa",
+    "name": "Potasa",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t K₂O",
+    "world_total": 47679161,
+    "top_producers": [
+      {
+        "country": "Canadá",
+        "value": 15132245,
+        "share": 31.74,
+        "continent": "Norteamérica"
+      },
+      {
+        "country": "Rusia",
+        "value": 9974000,
+        "share": 20.92,
+        "continent": "Europa/Asia"
+      },
+      {
+        "country": "Bielorrusia",
+        "value": 6500000,
+        "share": 13.63,
+        "continent": "Europa"
+      },
+      {
+        "country": "China",
+        "value": 5255000,
+        "share": 11.02,
+        "continent": "Asia"
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Norteamérica",
+        "value": 15542245,
+        "share": 32.6
+      },
+      {
+        "continent": "Asia",
+        "value": 11597930,
+        "share": 24.32
+      },
+      {
+        "continent": "Europa/Asia (Rusia)",
+        "value": 9974000,
+        "share": 20.92
+      },
+      {
+        "continent": "Europa",
+        "value": 9438439,
+        "share": 19.8
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 1126547,
+        "share": 2.36
+      }
+    ],
+    "status": "verified",
+    "source": "World Mining Data 2026 (BMF Austria)",
+    "source_url": "https://www.bmf.gv.at/en/topics/mining/mineral-resources-policy/wmd.html",
+    "note": "WMD 2026, producción 2024 expresada como contenido equivalente de K₂O. No corresponde a toneladas brutas de sales potásicas.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-015"
+    ],
+    "continent_note": "Reparto calculado con la serie completa WMD 2024. Rusia se mantiene como categoría transcontinental Europa/Asia."
+  },
+  "talco": {
+    "slug": "talco",
+    "name": "Talco / esteatita",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t",
+    "world_total": 7436758,
+    "top_producers": [
+      {
+        "country": "India",
+        "value": 1500000,
+        "continent": "Asia",
+        "share": 20.17
+      },
+      {
+        "country": "China",
+        "value": 1400000,
+        "continent": "Asia",
+        "share": 18.83
+      },
+      {
+        "country": "Brasil",
+        "value": 650000,
+        "continent": "Sudamérica",
+        "share": 8.74
+      },
+      {
+        "country": "Estados Unidos",
+        "value": 457000,
+        "continent": "Norteamérica",
+        "share": 6.15
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Asia",
+        "value": 4558733,
+        "share": 61.3
+      },
+      {
+        "continent": "Europa",
+        "value": 917696,
+        "share": 12.34
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 807632,
+        "share": 10.86
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 616507,
+        "share": 8.29
+      },
+      {
+        "continent": "África",
+        "value": 465541,
+        "share": 6.26
+      },
+      {
+        "continent": "Oceanía",
+        "value": 70649,
+        "share": 0.95
+      }
+    ],
+    "status": "verified",
+    "source": "World Mining Data 2026 (BMF Austria)",
+    "source_url": "https://www.bmf.gv.at/en/topics/mining/mineral-resources-policy/wmd.html",
+    "note": "WMD 2026 emplea la categoría estadística conjunta «Talc, Steatite and Pyrophyllite». Las cifras deben interpretarse para esa categoría combinada y no como producción exclusiva de talco puro.",
+    "aliases": [],
+    "aut_links": [],
+    "continent_note": "Reparto calculado con la serie completa WMD 2024. Actualmente este recurso se conserva como ficha contextual y no está vinculado a una AUT activa."
+  },
+  "carbonato-sodico-natural": {
+    "slug": "carbonato-sodico-natural",
+    "name": "Carbonato sódico natural",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t de Na₂CO₃ natural",
+    "world_total": 18400000,
+    "top_producers": [
+      {
+        "country": "Estados Unidos",
+        "value": 11700000,
+        "share": 63.59,
+        "continent": "Norteamérica"
+      },
+      {
+        "country": "Turquía",
+        "value": 6100000,
+        "share": 33.15,
+        "continent": "Asia"
+      },
+      {
+        "country": "Botsuana",
+        "value": 298000,
+        "share": 1.62,
+        "continent": "África"
+      },
+      {
+        "country": "Kenia",
+        "value": 265000,
+        "share": 1.44,
+        "continent": "África"
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Norteamérica",
+        "value": 11700000,
+        "share": 63.59
+      },
+      {
+        "continent": "Asia",
+        "value": 6100000,
+        "share": 33.15
+      },
+      {
+        "continent": "África",
+        "value": 581000,
+        "share": 3.16
+      }
+    ],
+    "status": "verified",
+    "source": "USGS Mineral Commodity Summaries 2026 – Soda Ash",
+    "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+    "note": "USGS MCS 2026, producción 2024 de carbonato sódico natural obtenido principalmente de trona y salmueras. El total mundial natural (18,4 Mt) está redondeado; las cifras por país suman aproximadamente 18,381 Mt. Turquía se incluye en la categoría natural porque predomina la producción a partir de trona.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-004"
+    ],
+    "continent_note": "Reparto calculado a partir de las cifras nacionales USGS 2024. El total mundial publicado está redondeado, por lo que la suma de porcentajes puede diferir ligeramente del 100%."
+  },
+  "zirconio": {
+    "slug": "zirconio",
+    "name": "Minerales de zirconio (principalmente circón)",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t de concentrado de circón",
+    "world_total": 1229219,
+    "top_producers": [
+      {
+        "country": "Australia",
+        "value": 310000,
+        "continent": "Oceanía",
+        "share": 25.22
+      },
+      {
+        "country": "Sudáfrica",
+        "value": 296600,
+        "continent": "África",
+        "share": 24.13
+      },
+      {
+        "country": "China",
+        "value": 140000,
+        "continent": "Asia",
+        "share": 11.39
+      },
+      {
+        "country": "Mozambique",
+        "value": 123660,
+        "continent": "África",
+        "share": 10.06
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "África",
+        "value": 600965,
+        "share": 48.89
+      },
+      {
+        "continent": "Oceanía",
+        "value": 310009,
+        "share": 25.22
+      },
+      {
+        "continent": "Asia",
+        "value": 263422,
+        "share": 21.43
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 39950,
+        "share": 3.25
+      },
+      {
+        "continent": "Europa",
+        "value": 8482,
+        "share": 0.69
+      },
+      {
+        "continent": "Europa/Asia (Rusia)",
+        "value": 4548,
+        "share": 0.37
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 1721,
+        "share": 0.14
+      }
+    ],
+    "status": "verified",
+    "source": "World Mining Data 2026 (BMF Austria)",
+    "source_url": "https://www.bmf.gv.at/en/topics/mining/mineral-resources-policy/wmd.html",
+    "note": "WMD 2026, producción 2024 de concentrado de circón. Se utiliza esta categoría homogénea para la estadística mundial.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-007",
+      "AUT-014",
+      "AUT-017",
+      "AUT-018",
+      "AUT-022",
+      "AUT-026"
+    ],
+    "continent_note": "Reparto calculado con la serie completa WMD 2024. Rusia se mantiene como categoría transcontinental Europa/Asia.",
+    "reserves_note": "Como contexto adicional, USGS Mineral Commodity Summaries 2026 estima reservas mundiales de zirconio superiores a 70 Mt de ZrO₂ equivalente; esta cifra de reservas no se mezcla con la serie WMD de producción de concentrado.",
+    "secondary_source": "USGS Mineral Commodity Summaries 2026 · Zirconium and Hafnium",
+    "secondary_source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-zirconium-hafnium.pdf"
+  },
+  "ti-minerales": {
+    "slug": "ti-minerales",
+    "name": "Minerales de titanio (ilmenita/rutilo)",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t de TiO₂",
+    "world_total": 9005073,
+    "top_producers": [
+      {
+        "country": "China",
+        "value": 3261400,
+        "share": 36.22,
+        "continent": "Asia"
+      },
+      {
+        "country": "Mozambique",
+        "value": 1902900,
+        "share": 21.13,
+        "continent": "África"
+      },
+      {
+        "country": "Sudáfrica",
+        "value": 1014000,
+        "share": 11.26,
+        "continent": "África"
+      },
+      {
+        "country": "Australia",
+        "value": 489500,
+        "share": 5.44,
+        "continent": "Oceanía"
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "África",
+        "value": 3751280,
+        "share": 41.66
+      },
+      {
+        "continent": "Asia",
+        "value": 3708950,
+        "share": 41.19
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 520000,
+        "share": 5.77
+      },
+      {
+        "continent": "Europa",
+        "value": 509240,
+        "share": 5.66
+      },
+      {
+        "continent": "Oceanía",
+        "value": 489500,
+        "share": 5.44
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 20203,
+        "share": 0.22
+      },
+      {
+        "continent": "Europa/Asia (Rusia)",
+        "value": 5900,
+        "share": 0.07
+      }
+    ],
+    "status": "verified",
+    "source": "World Mining Data 2026 (BMF Austria)",
+    "source_url": "https://www.bmf.gv.at/en/topics/mining/mineral-resources-policy/wmd.html",
+    "note": "WMD 2026, producción minera 2024 expresada como contenido de TiO₂. La serie integra minerales de titanio, principalmente ilmenita y rutilo, mediante su contenido equivalente de TiO₂.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-007",
+      "AUT-014",
+      "AUT-017",
+      "AUT-018",
+      "AUT-022",
+      "AUT-026",
+      "AUT-034"
+    ],
+    "continent_note": "Reparto calculado con la serie completa WMD 2024. Rusia se mantiene como categoría transcontinental Europa/Asia."
+  },
+  "galio": {
+    "slug": "galio",
+    "name": "Galio primario",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t de Ga",
+    "world_total": 987,
+    "top_producers": [
+      {
+        "country": "China",
+        "value": 974,
+        "share": 98.68,
+        "continent": "Asia"
+      },
+      {
+        "country": "Rusia",
+        "value": 7,
+        "share": 0.71,
+        "continent": "Europa/Asia"
+      },
+      {
+        "country": "Japón",
+        "value": 3,
+        "share": 0.3,
+        "continent": "Asia"
+      },
+      {
+        "country": "Corea del Sur",
+        "value": 3,
+        "share": 0.3,
+        "continent": "Asia"
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Asia",
+        "value": 980,
+        "share": 99.29
+      },
+      {
+        "continent": "Europa/Asia (Rusia)",
+        "value": 7,
+        "share": 0.71
+      }
+    ],
+    "status": "verified",
+    "source": "World Mining Data 2026 (BMF Austria)",
+    "source_url": "https://www.bmf.gv.at/en/topics/mining/mineral-resources-policy/wmd.html",
+    "note": "WMD 2026, producción 2024 de galio expresada como contenido de Ga. La producción mundial está extremadamente concentrada en China.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-012",
+      "AUT-013"
+    ],
+    "continent_note": "Reparto de la serie WMD 2024. Rusia se mantiene como categoría transcontinental Europa/Asia."
+  },
+  "estano": {
+    "slug": "estano",
+    "name": "Estaño (mina)",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t de Sn",
+    "world_total": 282124,
+    "top_producers": [
+      {
+        "country": "China",
+        "value": 71700,
+        "continent": "Asia",
+        "share": 25.41
+      },
+      {
+        "country": "Indonesia",
+        "value": 49877,
+        "continent": "Asia",
+        "share": 17.68
+      },
+      {
+        "country": "Perú",
+        "value": 32317,
+        "continent": "Sudamérica",
+        "share": 11.45
+      },
+      {
+        "country": "República Democrática del Congo",
+        "value": 23620,
+        "continent": "África",
+        "share": 8.37
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Asia",
+        "value": 156720,
+        "share": 55.55
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 70221,
+        "share": 24.89
+      },
+      {
+        "continent": "África",
+        "value": 40513,
+        "share": 14.36
+      },
+      {
+        "continent": "Oceanía",
+        "value": 11313,
+        "share": 4.01
+      },
+      {
+        "continent": "Europa/Asia (Rusia)",
+        "value": 3273,
+        "share": 1.16
+      },
+      {
+        "continent": "Europa",
+        "value": 56,
+        "share": 0.02
+      }
+    ],
+    "status": "verified",
+    "source": "World Mining Data 2026 (BMF Austria)",
+    "source_url": "https://www.bmf.gv.at/en/topics/mining/mineral-resources-policy/wmd.html",
+    "note": "WMD 2026, producción minera 2024 expresada como contenido de Sn. La serie completa por países permite cerrar el total mundial, el ranking y el reparto continental.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-012",
+      "AUT-013"
+    ],
+    "continent_note": "Reparto calculado con la serie completa WMD 2024. Rusia se mantiene como categoría transcontinental Europa/Asia."
+  },
+  "fosfato-roca": {
+    "slug": "fosfato-roca",
+    "name": "Roca fosfática",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t de P₂O₅",
+    "world_total": 77279130,
+    "top_producers": [
+      {
+        "country": "China",
+        "value": 34058400,
+        "share": 44.07,
+        "continent": "Asia"
+      },
+      {
+        "country": "Marruecos",
+        "value": 11271900,
+        "share": 14.59,
+        "continent": "África"
+      },
+      {
+        "country": "Rusia",
+        "value": 5968400,
+        "share": 7.72,
+        "continent": "Europa/Asia"
+      },
+      {
+        "country": "Estados Unidos",
+        "value": 5451000,
+        "share": 7.05,
+        "continent": "Norteamérica"
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Asia",
+        "value": 44931850,
+        "share": 58.14
+      },
+      {
+        "continent": "África",
+        "value": 16592530,
+        "share": 21.47
+      },
+      {
+        "continent": "Europa/Asia (Rusia)",
+        "value": 5968400,
+        "share": 7.72
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 5548700,
+        "share": 7.18
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 3240920,
+        "share": 4.19
+      },
+      {
+        "continent": "Oceanía",
+        "value": 660870,
+        "share": 0.86
+      },
+      {
+        "continent": "Europa",
+        "value": 335860,
+        "share": 0.43
+      }
+    ],
+    "status": "verified",
+    "source": "World Mining Data 2026 (BMF Austria)",
+    "source_url": "https://www.bmf.gv.at/en/topics/mining/mineral-resources-policy/wmd.html",
+    "note": "WMD 2026, producción 2024 expresada como contenido de P₂O₅. Las cifras no representan toneladas de roca fosfática bruta, sino el contenido equivalente de P₂O₅.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-015"
+    ],
+    "continent_note": "Reparto calculado con la serie completa WMD 2024. Rusia se mantiene como categoría transcontinental Europa/Asia."
+  },
+  "magnesita": {
+    "slug": "magnesita",
+    "name": "Magnesita",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t",
+    "world_total": 21042652,
+    "top_producers": [
+      {
+        "country": "China",
+        "value": 14000000,
+        "share": 66.53,
+        "continent": "Asia"
+      },
+      {
+        "country": "Turquía",
+        "value": 1604181,
+        "share": 7.62,
+        "continent": "Asia"
+      },
+      {
+        "country": "Brasil",
+        "value": 1240000,
+        "share": 5.89,
+        "continent": "Sudamérica"
+      },
+      {
+        "country": "Rusia",
+        "value": 961600,
+        "share": 4.57,
+        "continent": "Europa/Asia"
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Asia",
+        "value": 16034709,
+        "share": 76.2
+      },
+      {
+        "continent": "Europa",
+        "value": 1680843,
+        "share": 7.99
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 1240153,
+        "share": 5.89
+      },
+      {
+        "continent": "Europa/Asia (Rusia)",
+        "value": 961600,
+        "share": 4.57
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 710630,
+        "share": 3.38
+      },
+      {
+        "continent": "Oceanía",
+        "value": 409717,
+        "share": 1.95
+      },
+      {
+        "continent": "África",
+        "value": 5000,
+        "share": 0.02
+      }
+    ],
+    "status": "verified",
+    "source": "World Mining Data 2026 (BMF Austria)",
+    "source_url": "https://www.bmf.gv.at/en/topics/mining/mineral-resources-policy/wmd.html",
+    "note": "WMD 2026, producción mundial 2024 de magnesita. La serie completa sitúa a China con aproximadamente dos tercios de la producción mundial.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-005"
+    ],
+    "continent_note": "Reparto calculado con la serie completa WMD 2024. Rusia se mantiene como categoría transcontinental Europa/Asia."
+  },
+  "perlita": {
+    "slug": "perlita",
+    "name": "Perlita",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t",
+    "world_total": 4994544,
+    "top_producers": [
+      {
+        "country": "China",
+        "value": 1500000,
+        "share": 30.03,
+        "continent": "Asia"
+      },
+      {
+        "country": "Turquía",
+        "value": 1358577,
+        "share": 27.2,
+        "continent": "Asia"
+      },
+      {
+        "country": "Grecia",
+        "value": 993098,
+        "share": 19.88,
+        "continent": "Europa"
+      },
+      {
+        "country": "Estados Unidos",
+        "value": 716000,
+        "share": 14.34,
+        "continent": "Norteamérica"
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "Asia",
+        "value": 3066838,
+        "share": 61.4
+      },
+      {
+        "continent": "Europa",
+        "value": 1116920,
+        "share": 22.36
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 716000,
+        "share": 14.34
+      },
+      {
+        "continent": "Europa/Asia (Rusia)",
+        "value": 65000,
+        "share": 1.3
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 25813,
+        "share": 0.52
+      },
+      {
+        "continent": "Oceanía",
+        "value": 2973,
+        "share": 0.06
+      },
+      {
+        "continent": "África",
+        "value": 1000,
+        "share": 0.02
+      }
+    ],
+    "status": "verified",
+    "source": "World Mining Data 2026 (BMF Austria)",
+    "source_url": "https://www.bmf.gv.at/en/topics/mining/mineral-resources-policy/wmd.html",
+    "note": "WMD 2026, producción mundial 2024 de perlita. La serie completa permite cerrar total, ranking y distribución geográfica.",
+    "aliases": [],
+    "aut_links": [],
+    "continent_note": "Reparto calculado con la serie completa WMD 2024. Rusia se mantiene como categoría transcontinental Europa/Asia."
+  },
+  "vermiculita": {
+    "slug": "vermiculita",
+    "name": "Vermiculita",
+    "category": "mineral",
+    "year": 2024,
+    "unit": "t",
+    "world_total": 524124,
+    "top_producers": [
+      {
+        "country": "Sudáfrica",
+        "value": 163241,
+        "share": 31.15,
+        "continent": "África"
+      },
+      {
+        "country": "Estados Unidos",
+        "value": 100000,
+        "share": 19.08,
+        "continent": "Norteamérica"
+      },
+      {
+        "country": "Brasil",
+        "value": 55019,
+        "share": 10.5,
+        "continent": "Sudamérica"
+      },
+      {
+        "country": "Zimbabue",
+        "value": 54266,
+        "share": 10.35,
+        "continent": "África"
+      }
+    ],
+    "continent_shares": [
+      {
+        "continent": "África",
+        "value": 266550,
+        "share": 50.86
+      },
+      {
+        "continent": "Norteamérica",
+        "value": 100000,
+        "share": 19.08
+      },
+      {
+        "continent": "Asia",
+        "value": 57201,
+        "share": 10.91
+      },
+      {
+        "continent": "Sudamérica",
+        "value": 55019,
+        "share": 10.5
+      },
+      {
+        "continent": "Europa/Asia (Rusia)",
+        "value": 37354,
+        "share": 7.13
+      },
+      {
+        "continent": "Europa",
+        "value": 8000,
+        "share": 1.53
+      }
+    ],
+    "status": "verified",
+    "source": "World Mining Data 2026 (BMF Austria)",
+    "source_url": "https://www.bmf.gv.at/en/topics/mining/mineral-resources-policy/wmd.html",
+    "note": "WMD 2026, producción mundial 2024. La serie completa corrige el ranking parcial anterior: Sudáfrica y Estados Unidos son los principales productores.",
+    "aliases": [],
+    "aut_links": [],
+    "continent_note": "Reparto calculado con la serie completa WMD 2024. Rusia se mantiene como categoría transcontinental Europa/Asia."
+  },
+  "piedra-dimensionada": {
+    "slug": "piedra-dimensionada",
+    "name": "Piedra dimensionada",
+    "category": "proxy",
+    "year": 2024,
+    "unit": "t",
+    "world_total": null,
+    "top_producers": [],
+    "continent_shares": [],
+    "status": "no_series",
+    "source": "Metodología AUTOMINER-QR",
+    "source_url": "",
+    "note": "USGS no ofrece un ranking mundial homogéneo de producción para 2025; se usa solo como categoría conceptual para granito, travertino y calizas ornamentales.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-001",
+      "AUT-009"
+    ]
+  },
+  "caliza-dolomia": {
+    "slug": "caliza-dolomia",
+    "name": "Caliza y dolomía",
+    "category": "proxy",
+    "year": 2024,
+    "unit": "t",
+    "world_total": null,
+    "top_producers": [],
+    "continent_shares": [],
+    "status": "no_series",
+    "source": "Metodología AUTOMINER-QR",
+    "source_url": "",
+    "note": "No se dispone aquí de una serie mundial homogénea de roca bruta directamente comparable; se evita inventar ranking.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-002",
+      "AUT-004",
+      "AUT-005",
+      "AUT-008",
+      "AUT-009",
+      "AUT-012",
+      "AUT-020",
+      "AUT-021",
+      "AUT-022",
+      "AUT-026",
+      "AUT-031",
+      "AUT-032",
+      "AUT-034"
+    ]
+  },
+  "aridos": {
+    "slug": "aridos",
+    "name": "Áridos naturales y triturados",
+    "category": "proxy",
+    "year": 2024,
+    "unit": "t",
+    "world_total": null,
+    "top_producers": [],
+    "continent_shares": [],
+    "status": "no_series",
+    "source": "Metodología AUTOMINER-QR",
+    "source_url": "",
+    "note": "Las estadísticas mundiales de áridos no son suficientemente homogéneas para un ranking global único.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-002",
+      "AUT-024",
+      "AUT-026",
+      "AUT-027",
+      "AUT-032"
+    ]
+  },
+  "cemento": {
+    "slug": "cemento",
+    "name": "Cemento",
+    "category": "proxy",
+    "year": 2024,
+    "unit": "t",
+    "world_total": null,
+    "top_producers": [],
+    "continent_shares": [],
+    "status": "no_series",
+    "source": "Metodología AUTOMINER-QR",
+    "source_url": "",
+    "note": "Producto industrial derivado; en AUTOMINER-QR se descompone en sus materias primas minerales cuando procede.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-002",
+      "AUT-022",
+      "AUT-024",
+      "AUT-026",
+      "AUT-029",
+      "AUT-031",
+      "AUT-032"
+    ]
+  },
+  "arcillas": {
+    "slug": "arcillas",
+    "name": "Arcillas cerámicas",
+    "category": "proxy",
+    "year": 2024,
+    "unit": "t",
+    "world_total": null,
+    "top_producers": [],
+    "continent_shares": [],
+    "status": "no_series",
+    "source": "Metodología AUTOMINER-QR",
+    "source_url": "",
+    "note": "La categoría incluye familias minerales diferentes; el caolín no representa todas las arcillas.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-007",
+      "AUT-014",
+      "AUT-024",
+      "AUT-026",
+      "AUT-031"
+    ]
+  },
+  "geotermia-agua-mina": {
+    "slug": "geotermia-agua-mina",
+    "name": "Geotermia con agua de mina",
+    "category": "proxy",
+    "year": 2024,
+    "unit": "t",
+    "world_total": null,
+    "top_producers": [],
+    "continent_shares": [],
+    "status": "no_series",
+    "source": "Metodología AUTOMINER-QR",
+    "source_url": "",
+    "note": "Recurso geológico-energético, no commodity mineral; no procede un ranking de producción minera.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-023"
+    ]
+  },
+  "no-mineral": {
+    "slug": "no-mineral",
+    "name": "Materia no mineral / secundaria",
+    "category": "non-mineral",
+    "year": 2024,
+    "unit": "t",
+    "world_total": null,
+    "top_producers": [],
+    "continent_shares": [],
+    "status": "not_applicable",
+    "source": "AUTOMINER-QR",
+    "source_url": "",
+    "note": "Papel, polímeros, agua, calcín, chatarra, RAP y otros materiales secundarios no se representan mediante producción minera mundial.",
+    "aliases": [],
+    "aut_links": [
+      "AUT-002",
+      "AUT-003",
+      "AUT-004",
+      "AUT-005",
+      "AUT-006",
+      "AUT-009",
+      "AUT-011",
+      "AUT-013",
+      "AUT-015",
+      "AUT-016",
+      "AUT-017",
+      "AUT-018",
+      "AUT-019",
+      "AUT-020",
+      "AUT-021",
+      "AUT-022",
+      "AUT-023",
+      "AUT-024",
+      "AUT-025",
+      "AUT-026",
+      "AUT-027",
+      "AUT-029",
+      "AUT-032",
+      "AUT-033",
+      "AUT-034"
+    ]
+  }
+}
